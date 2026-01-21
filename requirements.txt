@@ -1,0 +1,21 @@
+
+# ---------- Core RAG ----------
+chromadb>=0.4.22
+sentence-transformers>=2.6.1
+
+# ---------- PDF Parsing ----------
+pypdf>=4.0.0
+
+# ---------- LLM API (choose ONE) ----------
+groq>=0.9.0
+# google-generativeai>=0.3.2
+# mistralai>=0.4.0
+
+# ---------- App / UI (Bonus) ----------
+streamlit>=1.32.0
+
+# ---------- Utilities ----------
+python-dotenv>=1.0.1
+# tqdm>=4.66.2
+
+# tf-keras
